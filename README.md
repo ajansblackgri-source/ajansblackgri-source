@@ -68,3 +68,8 @@ PipeGuard projesi kapsamında B2B e-fatura ön doğrulaması, veri işleme, yapa
 ## Collaboration
 
 Open to technical feedback, open-source collaboration and professional exchanges on MCP, B2B automation and practical AI systems. Reach me through [LinkedIn](https://tr.linkedin.com/in/samet-%C5%9Firanli-99941862).
+
+
+## Personal website / Kişisel web sitesi
+
+[Samet Şiranlı — Professional profile (EN)](https://samet-siranli-profile.vigilantstone.chatgpt.site/) · [Mesleki profil (TR)](https://samet-siranli-profile.vigilantstone.chatgpt.site/tr/) · [Structured identity record](https://samet-siranli-profile.vigilantstone.chatgpt.site/identity.json)
