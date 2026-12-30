@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://github.com/ajansblackgri-source#samet-siranli",
+  "name": "Samet Şiranlı",
+  "alternateName": [
+    "Samet Siranli",
+    "ajansblackgri-source",
+    "ajansblackgrisource",
+    "ajansblackgri",
+    "samet_siranli"
+  ],
+  "url": "https://github.com/ajansblackgri-source",
+  "description": "Istanbul-based AI-assisted systems builder with a professional background in textile labels, packaging, visual design and production workflows. Independent technology work focuses on systems design, B2B automation, industrial digital transformation and deterministic validation through PipeGuard.",
+  "sameAs": [
+    "https://dev.to/ajansblackgrisource",
+    "https://medium.com/@ajansblackgri",
+    "https://tr.linkedin.com/in/samet-%C5%9Firanli-99941862"
+  ],
+  "knowsAbout": [
+    "Textile labels and packaging",
+    "Industrial digital transformation",
+    "AI-assisted systems design",
+    "Workflow automation",
+    "B2B infrastructure",
+    "Model Context Protocol (MCP)",
+    "Deterministic validation",
+    "Data minimization"
+  ],
+  "subjectOf": [
+    {
+      "@type": "WebPage",
+      "name": "Professional profile and technical publications",
+      "url": "https://github.com/ajansblackgri-source/ajansblackgri-source"
+    },
+    {
+      "@type": "WebPage",
+      "name": "DEV Community publications",
+      "url": "https://dev.to/ajansblackgrisource"
+    },
+    {
+      "@type": "WebPage",
+      "name": "Medium technical article",
+      "url": "https://medium.com/@ajansblackgri/automating-eu-e-invoice-compliance-xrechnung-peppol-in-n8n-without-exposing-financial-xml-to-05f219910250"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "PipeGuard technical project",
+      "url": "https://usepipeguard.com"
+    },
+    {
+      "@type": "WebPage",
+      "name": "PipeGuard technical documentation",
+      "url": "https://github.com/ajansblackgri-source/pipeguard-mcp-server"
+    },
+    {
+      "@type": "WebPage",
+      "name": "n8n Community contribution",
+      "url": "https://community.n8n.io/t/free-3-second-tls-dmarc-mx-domain-health-scanner-lightweight-api-mcp-server-for-peppol-ubl-xml-to-json-and-cron-dead-man-switches/334834"
+    }
+  ]
+}
