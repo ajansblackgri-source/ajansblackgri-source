@@ -2,7 +2,7 @@
 
 **Systems Builder · AI & Automation · B2B Infrastructure · Industrial Digital Transformation**
 
-[LinkedIn](https://tr.linkedin.com/in/samet-%C5%9Firanli-99941862) · [PipeGuard](https://usepipeguard.com) · [DEV Community](https://dev.to/ajansblackgrisource) · [Medium](https://medium.com/@ajansblackgri) · [n8n Community contribution](https://community.n8n.io/t/free-3-second-tls-dmarc-mx-domain-health-scanner-lightweight-api-mcp-server-for-peppol-ubl-xml-to-json-and-cron-dead-man-switches/334834)
+[LinkedIn](https://www.linkedin.com/in/samet-%C5%9Firanl%C4%B1-99941862/) · [PipeGuard](https://usepipeguard.com) · [DEV Community](https://dev.to/ajansblackgrisource) · [Medium](https://medium.com/@ajansblackgri) · [n8n Community contribution](https://community.n8n.io/t/free-3-second-tls-dmarc-mx-domain-health-scanner-lightweight-api-mcp-server-for-peppol-ubl-xml-to-json-and-cron-dead-man-switches/334834)
 
 ## Professional profile
 
@@ -67,7 +67,7 @@ PipeGuard projesi kapsamında B2B e-fatura ön doğrulaması, veri işleme, yapa
 
 ## Collaboration
 
-Open to technical feedback, open-source collaboration and professional exchanges on MCP, B2B automation and practical AI systems. Reach me through [LinkedIn](https://tr.linkedin.com/in/samet-%C5%9Firanli-99941862).
+Open to technical feedback, open-source collaboration and professional exchanges on MCP, B2B automation and practical AI systems. Reach me through [LinkedIn](https://www.linkedin.com/in/samet-%C5%9Firanl%C4%B1-99941862/).
 
 
 ## Personal website / Kişisel web sitesi
