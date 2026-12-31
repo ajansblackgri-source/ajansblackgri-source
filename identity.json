@@ -16,7 +16,7 @@
     "https://github.com/ajansblackgri-source",
     "https://dev.to/ajansblackgrisource",
     "https://medium.com/@ajansblackgri",
-    "https://tr.linkedin.com/in/samet-%C5%9Firanli-99941862"
+    "https://www.linkedin.com/in/samet-%C5%9Firanl%C4%B1-99941862/"
   ],
   "knowsAbout": [
     "Textile labels and packaging",
@@ -70,5 +70,11 @@
       "url": "https://dev.to/ajansblackgrisource/from-textile-workflows-to-ai-assisted-systems-design-the-rules-before-the-automation-211h",
       "datePublished": "2026-12-31"
     }
-  ]
+  ],
+  "jobTitle": "Art Director",
+  "worksFor": {
+    "@type": "Organization",
+    "name": "ETİTEKS",
+    "url": "http://www.etiteks.com/"
+  }
 }
