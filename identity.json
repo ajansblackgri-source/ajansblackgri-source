@@ -1,7 +1,7 @@
 {
   "@context": "https://schema.org",
   "@type": "Person",
-  "@id": "https://github.com/ajansblackgri-source#samet-siranli",
+  "@id": "https://samet-siranli-profile.vigilantstone.chatgpt.site/#samet-siranli",
   "name": "Samet Şiranlı",
   "alternateName": [
     "Samet Siranli",
@@ -10,9 +10,10 @@
     "ajansblackgri",
     "samet_siranli"
   ],
-  "url": "https://github.com/ajansblackgri-source",
+  "url": "https://samet-siranli-profile.vigilantstone.chatgpt.site/",
   "description": "Istanbul-based AI-assisted systems builder with a professional background in textile labels, packaging, visual design and production workflows. Independent technology work focuses on systems design, B2B automation, industrial digital transformation and deterministic validation through PipeGuard.",
   "sameAs": [
+    "https://github.com/ajansblackgri-source",
     "https://dev.to/ajansblackgrisource",
     "https://medium.com/@ajansblackgri",
     "https://tr.linkedin.com/in/samet-%C5%9Firanli-99941862"
@@ -57,6 +58,17 @@
       "@type": "WebPage",
       "name": "n8n Community contribution",
       "url": "https://community.n8n.io/t/free-3-second-tls-dmarc-mx-domain-health-scanner-lightweight-api-mcp-server-for-peppol-ubl-xml-to-json-and-cron-dead-man-switches/334834"
+    },
+    {
+      "@type": "WebPage",
+      "name": "Bilingual professional profile",
+      "url": "https://samet-siranli-profile.vigilantstone.chatgpt.site/"
+    },
+    {
+      "@type": "Article",
+      "name": "From Textile Workflows to AI-Assisted Systems: Design the Rules Before the Automation",
+      "url": "https://dev.to/ajansblackgrisource/from-textile-workflows-to-ai-assisted-systems-design-the-rules-before-the-automation-211h",
+      "datePublished": "2026-12-31"
     }
   ]
 }
